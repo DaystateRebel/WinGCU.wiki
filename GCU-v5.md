@@ -2,6 +2,29 @@
 
 Microchip PIC 16F1829
 
+| Pin     | Function | Note       |
+|---------|----------|------------|
+| 1       |          |            |
+| 2       | RC5      | Q1 Ctrl    |
+| 3       | RC4      | Backlight  |
+| 4       |          |            |
+| 5       |          |            |
+| 6       |          |            |
+| 7       |          |            |
+| 8       | SCK1     | LCD        |
+| 9       |          |            |
+| 10      | SDA1     | LCD        |
+| 11      | RC2      | LED Ctrl   |
+| 12      |          |            |
+| 13      | AN4      | P Sensor   |
+| 14      |          |            |
+| 15      |          |            |
+| 16      |          |            |
+| 17      | Vss      |            |
+| 18      | Vdd      |            |
+| 19      |          |            |
+| 20      |          |            |
+
 Connecting a MPLab Pickit 4
 
 | GCU Pin | Function | Pickit Pin |
