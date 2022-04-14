@@ -38,13 +38,13 @@ Connecting a MPLab Pickit 4
 ![IMG_4038](https://user-images.githubusercontent.com/100051760/162761850-8ed04a51-09e9-4bcb-b0a1-f048fc364918.jpg)
 
 ## Parts
-| Name | Marking | Part       | Datasheet
-|------|---------|------------|------------|
-|IC1   |         | PIC16F1829 |            |
-|IC2   |
-|IC3   |
-|IC4   |
-|IC5   |
+| Name | Marking | Part        | Datasheet  |
+|------|---------|-------------|------------|
+|IC1   |         | PIC16F1829  | https://ww1.microchip.com/downloads/en/DeviceDoc/41440A.pdf |
+|IC2   |         |             |            |
+|IC3   |         |             |            |
+|IC4   | Dt2     | PUMD2       | https://assets.nexperia.com/documents/data-sheet/PEMD2_PIMD2_PUMD2.pdf |
+|IC5   |         |             |            |
 |IC6   | L562    |Ti TPS560200 | https://www.ti.com/lit/ds/symlink/tps560200.pdf?ts=1649956420165&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FTPS560200 |
 
 ### Pressure Sensor
