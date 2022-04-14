@@ -37,4 +37,12 @@ Connecting a MPLab Pickit 4
 
 ![IMG_4038](https://user-images.githubusercontent.com/100051760/162761850-8ed04a51-09e9-4bcb-b0a1-f048fc364918.jpg)
 
-# Pressure Sensor
+## Parts
+IC1 - PIC16F1829
+IC2
+IC3
+IC4
+IC5
+IC6 - Ti TPS560200
+
+### Pressure Sensor
