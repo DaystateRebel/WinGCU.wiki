@@ -48,7 +48,7 @@ https://www.cynergy3.com/sites/default/files/cynergy3-imp-v5.pdf
 
 Connecting a MPLab Pickit 4
 
-| GCU Pin | Function | Pickit Pin |
+| GCU Pin | Function | Pickit4 Pin |
 |---------|----------|------------|
 | 1       |  VDD     | 2          |
 | 2       |  MCLR    | 1          |
