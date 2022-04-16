@@ -8,7 +8,7 @@ Microchip PIC 16F1829
 | 2       | RC5      | Q1 Ctrl    |
 | 3       | RC4      | Backlight  |
 | 4       |          |            |
-| 5       |          |            |
+| 5       | RB7      | Trig.2     |
 | 6       | RC7      | Laser PSU Ctrl           |
 | 7       |          |            |
 | 8       | SCK1     | LCD        |
