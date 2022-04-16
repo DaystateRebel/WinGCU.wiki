@@ -17,7 +17,7 @@ Microchip PIC 16F1829
 | 11      | RC2      | LED Ctrl   |
 | 12      |          |            |
 | 13      | AN4      | P Sensor   |
-| 14      |          |            |
+| 14      | AN2      | Hi V       |
 | 15      |          |            |
 | 16      |          |            |
 | 17      | Vss      |            |
