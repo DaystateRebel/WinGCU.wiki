@@ -42,7 +42,9 @@ Microchip PIC 16F1829
 
 https://www.cynergy3.com/sites/default/files/cynergy3-imp-v5.pdf
 
+## LCD
 
+https://www.midasdisplays.com/product-explorer/lcds/mono-cog-character-lcds/mccog21605b/mccog21605b6w-fptlwi
 
 # Programming / Debug
 
