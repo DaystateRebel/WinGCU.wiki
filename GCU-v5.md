@@ -23,7 +23,7 @@ Microchip PIC 16F1829
 | 17      | Vss      |            |
 | 18      | Vdd      |            |
 | 19      | RA5      | Safety     |
-| 20      |          |            |
+| 20      | AN3      | Battery V  |
 
 # Parts
 
