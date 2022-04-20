@@ -12,7 +12,7 @@ Microchip PIC 16F1829
 | 6       | RC7      | Laser PSU Ctrl           |
 | 7       | RB7      | Breach     |
 | 8       | SCK1     | LCD        |
-| 9       | RB5      | Safety     |
+| 9       | RB5      | Trigger    |
 | 10      | SDA1     | LCD        |
 | 11      | RC2      | LED Ctrl   |
 | 12      |          |            |
@@ -22,7 +22,7 @@ Microchip PIC 16F1829
 | 16      |          |            |
 | 17      | Vss      |            |
 | 18      | Vdd      |            |
-| 19      |          |            |
+| 19      | RA5      | Safety     |
 | 20      |          |            |
 
 # Parts
