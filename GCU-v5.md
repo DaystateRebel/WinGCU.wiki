@@ -17,13 +17,13 @@ Microchip PIC 16F1829
 | 11      | RC2      | LED Ctrl   |
 | 12      |          |            |
 | 13      | AN4      | P Sensor   |
-| 14      | AN2      | Battery V  |
+| 14      | AN2      | Coil V     |
 | 15      |          |            |
 | 16      |          |            |
 | 17      | Vss      |            |
 | 18      | Vdd      |            |
 | 19      | RA5      | Safety     |
-| 20      | AN3      | Hi V       |
+| 20      | AN3      | Battery V  |
 
 # Parts
 
