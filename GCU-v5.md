@@ -38,6 +38,11 @@ Microchip PIC 16F1829
 |IC5   | HW38    |             |            |
 |IC6   | L562    |Ti TPS560200 | https://www.ti.com/lit/ds/symlink/tps560200.pdf?ts=1649956420165&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FTPS560200 |
 
+## Semiconductors
+| Name | Marking | Part        | Datasheet  |
+|------|---------|-------------|------------|
+| Q1   |         |FDMC86102LZ  | https://www.onsemi.com/pdf/datasheet/fdmc86102lz-d.pdf |
+
 ## Pressure Sensor
 
 https://www.cynergy3.com/sites/default/files/cynergy3-imp-v5.pdf
