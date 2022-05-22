@@ -41,7 +41,8 @@ Microchip PIC 16F1829
 ## Semiconductors
 | Name | Marking | Part        | Datasheet  |
 |------|---------|-------------|------------|
-| Q1   |         |FDMC86102LZ  | https://www.onsemi.com/pdf/datasheet/fdmc86102lz-d.pdf |
+| Q1   |         | FDMC86102LZ | https://www.onsemi.com/pdf/datasheet/fdmc86102lz-d.pdf |
+| D1   |         | SS115       | https://www.taiwansemi.com/en/products/details/SS115 |
 
 ## Pressure Sensor
 
